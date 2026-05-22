@@ -1,0 +1,36 @@
+/* تخصيص الخط والتحولات السلسة للمظهر */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* تخصيص شريط التمرير (Scrollbar) المودرن */
+.custom-scroll::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+    background: #0284c7;
+    border-radius: 10px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/* حركة الكروت التفاعلية عند التمرير بالماوس */
+.grid-icon-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.grid-icon-card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* تأكيد تنسيق ترتيب الأيقونة فوق النص مباشرة برأس رأسي متناسق وثابت */
+#bottom-navigation-bar button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
